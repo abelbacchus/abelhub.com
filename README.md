@@ -5,9 +5,10 @@ The site, as static files for GitHub Pages. No build step: what is here is what 
 ```
 index.html              home
 about.html              the studio
-contact.html            support, pointing at the service desk
+contact.html            contact, by email
 apps/multazam.html      Multazam's product page
-legal/                  Multazam's privacy policy and support page
+apps/seamstone.html     Seamstone's product page
+legal/                  privacy policies, and Multazam's support page
 assets/                 simulator captures, replaceable
 tokens.css base.css     design tokens and base rules (Hallmark, theme Studio)
 site.css                the page styles; the Hallmark stamp is its first line

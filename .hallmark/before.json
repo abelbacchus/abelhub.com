@@ -14,7 +14,6 @@
     "about.html",
     "apps/multazam.html",
     "contact.html",
-    "https://abelhub.atlassian.net/servicedesk/customer/portal/1",
     "legal/multazam-privacy.html"
    ],
    "fields": [],
@@ -41,7 +40,6 @@
     "about.html",
     "apps/multazam.html",
     "contact.html",
-    "https://abelhub.atlassian.net/servicedesk/customer/portal/1",
     "legal/multazam-privacy.html"
    ],
    "fields": [],
@@ -56,8 +54,7 @@
     "../about.html",
     "../apps/multazam.html",
     "../contact.html",
-    "../legal/multazam-privacy.html",
-    "https://abelhub.atlassian.net/servicedesk/customer/portal/1"
+    "../legal/multazam-privacy.html"
    ],
    "fields": [],
    "hooks": [],
@@ -71,8 +68,7 @@
     "../about.html",
     "../apps/multazam.html",
     "../contact.html",
-    "../legal/multazam-privacy.html",
-    "https://abelhub.atlassian.net/servicedesk/customer/portal/1"
+    "../legal/multazam-privacy.html"
    ],
    "fields": [],
    "hooks": [],
@@ -86,8 +82,7 @@
     "../about.html",
     "../apps/multazam.html",
     "../contact.html",
-    "../legal/multazam-privacy.html",
-    "https://abelhub.atlassian.net/servicedesk/customer/portal/1"
+    "../legal/multazam-privacy.html"
    ],
    "fields": [],
    "hooks": [],
@@ -106,7 +101,6 @@
    "about.html",
    "apps/multazam.html",
    "contact.html",
-   "https://abelhub.atlassian.net/servicedesk/customer/portal/1",
    "legal/multazam-privacy.html"
   ],
   "fields": [],
