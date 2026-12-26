@@ -8,7 +8,8 @@ about.html              the studio
 contact.html            contact, by email
 apps/multazam.html      Multazam's product page
 apps/seamstone.html     Seamstone's product page
-legal/                  privacy policies, and Multazam's support page
+apps/ilaf.html          Ilaf's product page
+legal/                  privacy policies, Ilaf's terms, and Multazam's support page
 assets/                 simulator captures, replaceable
 tokens.css base.css     design tokens and base rules (Hallmark, theme Studio)
 site.css                the page styles; the Hallmark stamp is its first line
